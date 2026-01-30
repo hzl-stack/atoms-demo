@@ -1,0 +1,65 @@
+version: '3.8'
+
+services:
+  postgres:
+    image: postgres:14
+    container_name: atoms-postgres
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: atoms_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+    networks:
+      - atoms-network
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "postgres"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  redis:
+    image: redis:7
+    container_name: atoms-redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis-data:/data
+    networks:
+      - atoms-network
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  # Uncomment if you want to use Nacos
+  # nacos:
+  #   image: nacos/nacos-server:latest
+  #   container_name: atoms-nacos
+  #   environment:
+  #     - MODE=standalone
+  #     - JVM_XMS=512m
+  #     - JVM_XMX=512m
+  #   ports:
+  #     - "8848:8848"
+  #     - "9848:9848"
+  #   networks:
+  #     - atoms-network
+  #   depends_on:
+  #     - postgres
+  #   healthcheck:
+  #     test: ["CMD", "curl", "-f", "http://localhost:8848/nacos/"]
+  #     interval: 5s
+  #     timeout: 5s
+  #     retries: 5
+
+networks:
+  atoms-network:
+    driver: bridge
+
+volumes:
+  postgres-data:
+  redis-data:

@@ -1,0 +1,105 @@
+2026-01-30 08:50:50,103 - main - INFO - === Logging system initialized ===
+2026-01-30 08:50:50,103 - main - INFO - Log file: logs/app_20260130_085050.log
+2026-01-30 08:50:50,103 - main - INFO - Log level: INFO
+2026-01-30 08:50:50,104 - main - INFO - Timestamp: 20260130_085050
+2026-01-30 08:50:50,858 - main - INFO - Included router: routers.aihub.router
+2026-01-30 08:50:50,884 - main - INFO - Included router: routers.auth.router
+2026-01-30 08:50:50,927 - main - INFO - Included router: routers.chat_messages.router
+2026-01-30 08:50:50,929 - main - INFO - Included router: routers.health.router
+2026-01-30 08:50:51,048 - main - INFO - Included router: routers.projects.router
+2026-01-30 08:50:51,072 - main - INFO - Included router: routers.settings.router
+2026-01-30 08:50:51,128 - main - INFO - Included router: routers.storage.router
+2026-01-30 08:50:51,138 - main - INFO - Included router: routers.user.router
+2026-01-30 08:50:51,140 - main - INFO - === Application startup initiated ===
+2026-01-30 08:50:51,140 - services.database - DEBUG - [DB_OP] Starting database initialization
+2026-01-30 08:50:51,140 - services.database - INFO - 🔧 Starting database initialization...
+2026-01-30 08:50:51,140 - core.database - INFO - Starting database initialization...
+2026-01-30 08:50:51,140 - core.config - DEBUG - Read dynamic attribute database_url from environment variable DATABASE_URL
+2026-01-30 08:50:51,140 - core.database - INFO - Normalizing database URL for async compatibility...
+2026-01-30 08:50:51,141 - core.database - INFO - Creating async database engine...
+2026-01-30 08:50:51,141 - core.database - INFO - Using QueuePool with connection pooling for non-Lambda environment
+2026-01-30 08:50:51,236 - core.database - INFO - Database engine created successfully
+2026-01-30 08:50:51,236 - core.database - INFO - Creating async session maker...
+2026-01-30 08:50:51,237 - core.database - INFO - Async session maker created successfully
+2026-01-30 08:50:51,237 - core.database - INFO - Database connection initialized successfully
+2026-01-30 08:50:51,237 - services.database - INFO - 🔧 Database connection initialized, now creating tables if tables not exist...
+2026-01-30 08:50:51,237 - core.database - DEBUG - [DB_OP] Starting create_tables
+2026-01-30 08:50:51,238 - core.database - INFO - 🔧 Starting table creation...
+2026-01-30 08:50:52,923 - core.database - INFO - Tables initialized successfully
+2026-01-30 08:50:52,924 - core.database - DEBUG - [DB_OP] Create tables completed in 1.6862s
+2026-01-30 08:50:52,997 - services.database - INFO - 🔧 Table creation completed
+2026-01-30 08:50:52,997 - services.database - INFO - Database initialized successfully
+2026-01-30 08:50:52,998 - services.database - DEBUG - [DB_OP] Database initialization completed in 1.8578s
+2026-01-30 08:50:52,999 - services.mock_data - INFO - mock_data directory not found, skipping mock initialization
+2026-01-30 08:50:52,999 - services.database - DEBUG - [DB_OP] Starting database initialization
+2026-01-30 08:50:52,999 - services.database - INFO - 🔧 Starting database initialization...
+2026-01-30 08:50:53,000 - core.database - INFO - Starting database initialization...
+2026-01-30 08:50:53,000 - core.database - INFO - Database already initialized
+2026-01-30 08:50:53,000 - services.database - INFO - 🔧 Database connection initialized, now creating tables if tables not exist...
+2026-01-30 08:50:53,000 - core.database - DEBUG - [DB_OP] Starting create_tables
+2026-01-30 08:50:53,000 - core.database - INFO - Tables already initialized
+2026-01-30 08:50:53,000 - services.database - INFO - 🔧 Table creation completed
+2026-01-30 08:50:53,000 - services.database - INFO - Database initialized successfully
+2026-01-30 08:50:53,000 - services.database - DEBUG - [DB_OP] Database initialization completed in 0.0011s
+2026-01-30 08:50:53,000 - core.config - DEBUG - Read dynamic attribute admin_user_id from environment variable ADMIN_USER_ID
+2026-01-30 08:50:53,001 - core.config - DEBUG - Read dynamic attribute admin_user_email from environment variable ADMIN_USER_EMAIL
+2026-01-30 08:50:53,517 - services.auth - DEBUG - Admin user 940315 already exists
+2026-01-30 08:50:53,591 - main - INFO - === Application startup completed successfully ===
+2026-01-30 08:51:06,996 - core.config - DEBUG - Read dynamic attribute jwt_secret_key from environment variable JWT_SECRET_KEY
+2026-01-30 08:51:06,997 - core.config - DEBUG - Read dynamic attribute jwt_algorithm from environment variable JWT_ALGORITHM
+2026-01-30 08:51:07,014 - core.auth - DEBUG - Authentication token validated for user hash: 402ebce1
+2026-01-30 08:51:12,146 - core.auth - DEBUG - Authentication token validated for user hash: 402ebce1
+2026-01-30 08:51:12,502 - core.auth - DEBUG - Authentication token validated for user hash: 402ebce1
+2026-01-30 08:51:12,886 - core.auth - DEBUG - Authentication token validated for user hash: 402ebce1
+2026-01-30 08:51:12,886 - core.database - DEBUG - [DB_OP] Starting get_db session creation
+2026-01-30 08:51:12,886 - core.database - DEBUG - [DB_OP] Database session created successfully in 0.0002s
+2026-01-30 08:51:12,887 - routers.chat_messages - DEBUG - Querying chat_messagess: query={"project_id":"default"}, sort=created_at, skip=0, limit=100, fields=None
+2026-01-30 08:51:13,489 - routers.chat_messages - DEBUG - Found 0 chat_messagess
+2026-01-30 08:51:13,490 - core.database - DEBUG - [DB_OP] Database session cleanup after 0.6039s
+2026-01-30 08:51:16,509 - core.auth - DEBUG - Authentication token validated for user hash: 402ebce1
+2026-01-30 08:51:16,510 - core.database - DEBUG - [DB_OP] Starting get_db session creation
+2026-01-30 08:51:16,510 - core.database - DEBUG - [DB_OP] Database session created successfully in 0.0002s
+2026-01-30 08:51:16,510 - routers.chat_messages - DEBUG - Creating new chat_messages with data: project_id='default' role='user' content='hhhhh' created_at='2026-01-30T16:56:28.072Z'
+2026-01-30 08:51:17,477 - services.chat_messages - INFO - Created chat_messages with id: 1
+2026-01-30 08:51:17,477 - routers.chat_messages - INFO - Chat_messages created successfully with id: 1
+2026-01-30 08:51:17,478 - core.database - DEBUG - [DB_OP] Database session cleanup after 0.9687s
+2026-01-30 08:51:19,865 - core.auth - DEBUG - Authentication token validated for user hash: 402ebce1
+2026-01-30 08:51:19,865 - core.database - DEBUG - [DB_OP] Starting get_db session creation
+2026-01-30 08:51:19,866 - core.database - DEBUG - [DB_OP] Database session created successfully in 0.0007s
+2026-01-30 08:51:19,867 - routers.chat_messages - DEBUG - Creating new chat_messages with data: project_id='default' role='assistant' content='我理解了你的需求:"hhhhh"\n\n正在为你生成代码...\n\n我会创建以下文件:\n- index.html\n- styles.css\n- script.js\n\n请稍等片刻,代码生成完成后会在右侧预览区域显示。' created_at='2026-01-30T16:56:31.434Z'
+2026-01-30 08:51:20,676 - services.chat_messages - INFO - Created chat_messages with id: 2
+2026-01-30 08:51:20,676 - routers.chat_messages - INFO - Chat_messages created successfully with id: 2
+2026-01-30 08:51:20,677 - core.database - DEBUG - [DB_OP] Database session cleanup after 0.8114s
+2026-01-30 08:51:27,781 - core.auth - DEBUG - Authentication token validated for user hash: 402ebce1
+2026-01-30 08:51:28,156 - core.auth - DEBUG - Authentication token validated for user hash: 402ebce1
+2026-01-30 08:51:28,156 - core.database - DEBUG - [DB_OP] Starting get_db session creation
+2026-01-30 08:51:28,156 - core.database - DEBUG - [DB_OP] Database session created successfully in 0.0003s
+2026-01-30 08:51:28,157 - routers.chat_messages - DEBUG - Querying chat_messagess: query={"project_id":"default"}, sort=created_at, skip=0, limit=100, fields=None
+2026-01-30 08:51:28,596 - routers.chat_messages - DEBUG - Found 2 chat_messagess
+2026-01-30 08:51:28,597 - core.database - DEBUG - [DB_OP] Database session cleanup after 0.4412s
+2026-01-30 08:51:35,433 - core.auth - DEBUG - Authentication token validated for user hash: 402ebce1
+2026-01-30 08:51:35,813 - core.auth - DEBUG - Authentication token validated for user hash: 402ebce1
+2026-01-30 08:51:35,813 - core.database - DEBUG - [DB_OP] Starting get_db session creation
+2026-01-30 08:51:35,814 - core.database - DEBUG - [DB_OP] Database session created successfully in 0.0006s
+2026-01-30 08:51:35,814 - routers.chat_messages - DEBUG - Querying chat_messagess: query={"project_id":"default"}, sort=created_at, skip=0, limit=100, fields=None
+2026-01-30 08:51:36,253 - routers.chat_messages - DEBUG - Found 2 chat_messagess
+2026-01-30 08:51:36,254 - core.database - DEBUG - [DB_OP] Database session cleanup after 0.4407s
+2026-01-30 08:51:47,987 - core.auth - DEBUG - Authentication token validated for user hash: 402ebce1
+2026-01-30 08:51:52,628 - core.auth - DEBUG - Authentication token validated for user hash: 402ebce1
+2026-01-30 08:51:53,019 - core.auth - DEBUG - Authentication token validated for user hash: 402ebce1
+2026-01-30 08:51:53,416 - core.auth - DEBUG - Authentication token validated for user hash: 402ebce1
+2026-01-30 08:51:53,417 - core.database - DEBUG - [DB_OP] Starting get_db session creation
+2026-01-30 08:51:53,417 - core.database - DEBUG - [DB_OP] Database session created successfully in 0.0004s
+2026-01-30 08:51:53,418 - routers.chat_messages - DEBUG - Querying chat_messagess: query={"project_id":"default"}, sort=created_at, skip=0, limit=100, fields=None
+2026-01-30 08:51:53,859 - routers.chat_messages - DEBUG - Found 2 chat_messagess
+2026-01-30 08:51:53,860 - core.database - DEBUG - [DB_OP] Database session cleanup after 0.4435s
+2026-01-30 08:53:50,400 - core.auth - DEBUG - Authentication token validated for user hash: 402ebce1
+2026-01-30 08:54:36,988 - core.auth - DEBUG - Authentication token validated for user hash: 402ebce1
+2026-01-30 08:55:11,781 - core.auth - DEBUG - Authentication token validated for user hash: 402ebce1
+2026-01-30 08:55:12,108 - core.auth - DEBUG - Authentication token validated for user hash: 402ebce1
+2026-01-30 08:55:12,434 - core.auth - DEBUG - Authentication token validated for user hash: 402ebce1
+2026-01-30 08:55:12,434 - core.database - DEBUG - [DB_OP] Starting get_db session creation
+2026-01-30 08:55:12,434 - core.database - DEBUG - [DB_OP] Database session created successfully in 0.0003s
+2026-01-30 08:55:12,435 - routers.chat_messages - DEBUG - Querying chat_messagess: query={"project_id":"default"}, sort=created_at, skip=0, limit=100, fields=None
+2026-01-30 08:55:12,876 - routers.chat_messages - DEBUG - Found 2 chat_messagess
+2026-01-30 08:55:12,878 - core.database - DEBUG - [DB_OP] Database session cleanup after 0.4434s

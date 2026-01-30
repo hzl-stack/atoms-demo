@@ -1,0 +1,54 @@
+2026-01-30 08:42:48,614 - main - INFO - === Logging system initialized ===
+2026-01-30 08:42:48,615 - main - INFO - Log file: logs/app_20260130_084248.log
+2026-01-30 08:42:48,615 - main - INFO - Log level: INFO
+2026-01-30 08:42:48,615 - main - INFO - Timestamp: 20260130_084248
+2026-01-30 08:42:50,708 - main - INFO - Included router: routers.aihub.router
+2026-01-30 08:42:50,729 - main - INFO - Included router: routers.auth.router
+2026-01-30 08:42:50,776 - main - INFO - Included router: routers.chat_messages.router
+2026-01-30 08:42:50,780 - main - INFO - Included router: routers.health.router
+2026-01-30 08:42:50,931 - main - INFO - Included router: routers.projects.router
+2026-01-30 08:42:50,955 - main - INFO - Included router: routers.settings.router
+2026-01-30 08:42:50,998 - main - INFO - Included router: routers.storage.router
+2026-01-30 08:42:51,012 - main - INFO - Included router: routers.user.router
+2026-01-30 08:42:51,013 - main - INFO - === Application startup initiated ===
+2026-01-30 08:42:51,013 - services.database - DEBUG - [DB_OP] Starting database initialization
+2026-01-30 08:42:51,013 - services.database - INFO - 🔧 Starting database initialization...
+2026-01-30 08:42:51,014 - core.database - INFO - Starting database initialization...
+2026-01-30 08:42:51,014 - core.config - DEBUG - Read dynamic attribute database_url from environment variable DATABASE_URL
+2026-01-30 08:42:51,014 - core.database - INFO - Normalizing database URL for async compatibility...
+2026-01-30 08:42:51,016 - core.database - INFO - Creating async database engine...
+2026-01-30 08:42:51,016 - core.database - INFO - Using QueuePool with connection pooling for non-Lambda environment
+2026-01-30 08:42:51,082 - core.database - INFO - Database engine created successfully
+2026-01-30 08:42:51,082 - core.database - INFO - Creating async session maker...
+2026-01-30 08:42:51,083 - core.database - INFO - Async session maker created successfully
+2026-01-30 08:42:51,083 - core.database - INFO - Database connection initialized successfully
+2026-01-30 08:42:51,083 - services.database - INFO - 🔧 Database connection initialized, now creating tables if tables not exist...
+2026-01-30 08:42:51,083 - core.database - DEBUG - [DB_OP] Starting create_tables
+2026-01-30 08:42:51,083 - core.database - INFO - 🔧 Starting table creation...
+2026-01-30 08:42:52,534 - core.database - INFO - Tables initialized successfully
+2026-01-30 08:42:52,535 - core.database - DEBUG - [DB_OP] Create tables completed in 1.4517s
+2026-01-30 08:42:52,598 - services.database - INFO - 🔧 Table creation completed
+2026-01-30 08:42:52,599 - services.database - INFO - Database initialized successfully
+2026-01-30 08:42:52,599 - services.database - DEBUG - [DB_OP] Database initialization completed in 1.5859s
+2026-01-30 08:42:52,602 - services.mock_data - INFO - mock_data directory not found, skipping mock initialization
+2026-01-30 08:42:52,602 - services.database - DEBUG - [DB_OP] Starting database initialization
+2026-01-30 08:42:52,602 - services.database - INFO - 🔧 Starting database initialization...
+2026-01-30 08:42:52,602 - core.database - INFO - Starting database initialization...
+2026-01-30 08:42:52,602 - core.database - INFO - Database already initialized
+2026-01-30 08:42:52,602 - services.database - INFO - 🔧 Database connection initialized, now creating tables if tables not exist...
+2026-01-30 08:42:52,602 - core.database - DEBUG - [DB_OP] Starting create_tables
+2026-01-30 08:42:52,603 - core.database - INFO - Tables already initialized
+2026-01-30 08:42:52,603 - services.database - INFO - 🔧 Table creation completed
+2026-01-30 08:42:52,603 - services.database - INFO - Database initialized successfully
+2026-01-30 08:42:52,603 - services.database - DEBUG - [DB_OP] Database initialization completed in 0.0011s
+2026-01-30 08:42:52,603 - core.config - DEBUG - Read dynamic attribute admin_user_id from environment variable ADMIN_USER_ID
+2026-01-30 08:42:52,603 - core.config - DEBUG - Read dynamic attribute admin_user_email from environment variable ADMIN_USER_EMAIL
+2026-01-30 08:42:53,050 - services.auth - DEBUG - Admin user 940315 already exists
+2026-01-30 08:42:53,113 - main - INFO - === Application startup completed successfully ===
+2026-01-30 08:43:09,315 - core.config - DEBUG - Read dynamic attribute jwt_secret_key from environment variable JWT_SECRET_KEY
+2026-01-30 08:43:09,315 - core.config - DEBUG - Read dynamic attribute jwt_algorithm from environment variable JWT_ALGORITHM
+2026-01-30 08:43:09,323 - core.auth - DEBUG - Authentication token validated for user hash: 402ebce1
+2026-01-30 08:44:10,933 - services.database - DEBUG - [DB_OP] Starting database close
+2026-01-30 08:44:11,001 - core.database - INFO - Database connection closed and engine disposed
+2026-01-30 08:44:11,001 - services.database - INFO - Database connections closed
+2026-01-30 08:44:11,001 - services.database - DEBUG - [DB_OP] Database close completed in 0.0678s

@@ -1,0 +1,39 @@
+{
+    "title": "projects",
+    "type": "object",
+    "properties": {
+        "id": {
+            "type": "integer",
+            "description": "Primary key, auto-increment"
+        },
+        "user_id": {
+            "type": "string",
+            "description": "Project owner user ID"
+        },
+        "name": {
+            "type": "string",
+            "description": "Project name"
+        },
+        "description": {
+            "type": "string",
+            "description": "Project description"
+        },
+        "members": {
+            "type": "integer",
+            "description": "Number of members"
+        },
+        "created_at": {
+            "type": "string",
+            "description": "Project creation timestamp"
+        },
+        "updated_at": {
+            "type": "string",
+            "description": "Project last update timestamp"
+        }
+    },
+    "required": [
+        "id",
+        "user_id",
+        "name"
+    ]
+}
